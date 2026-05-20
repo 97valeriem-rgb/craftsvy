@@ -1,0 +1,330 @@
+html{
+    scroll-behavior:smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background:#f6f1f1;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 60px;
+    background:#f6f1f1;
+}
+
+.logo{
+    font-size:48px;
+    font-weight:700;
+    color:#4b1e1e;
+    letter-spacing:-2px;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+    align-items:center;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#4b1e1e;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    opacity:0.6;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 20px 40px;
+    background:#f6f1f1;
+}
+
+.hero h1{
+    font-size:52px;
+    color:#4b1e1e;
+    font-weight:500;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#6d4b4b;
+}
+/* Password*/
+
+.password-box{
+    position: relative;
+    width:100%;
+}
+
+.password-box input{
+    width:100%;
+    padding-right:45px;
+}
+
+.toggle-password{
+   position: relative;
+    cursor:pointer;
+    font-size:16px;
+    z-index:10;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+    padding:60px;
+}
+/* CARD */
+.card{
+    background:transparent;
+    border-radius:0;
+    overflow:hidden;
+    box-shadow:none;
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    background:white;
+}
+
+.card-body{
+    text-align:center;
+    padding-top:20px;
+}
+
+.card-body h3{
+    font-size:24px;
+    color:#4b1e1e;
+    margin-bottom:10px;
+    font-weight:500;
+}
+
+.card-body p{
+    color:#7a5a5a;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+button{
+    background:#4b1e1e;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:15px;
+    border-radius:0;
+    width:100%;
+}
+
+button:hover{
+    background:#2e1111;
+}
+
+/* POP-UP CARD*/
+
+.popup-card{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    color:#4b1e1e;
+    padding:35px 50px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    display:none;
+    z-index:9999;
+    text-align:center;
+    min-width:320px;
+    animation:popupAnim 0.4s ease;
+}
+
+.popup-card h2{
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+.popup-card p{
+    color:#7b5c5c;
+    font-size:16px;
+}
+
+@keyframes popupAnim{
+
+    from{
+        opacity:0;
+        transform:translate(-50%,-45%) scale(0.8);
+    }
+
+    to{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(1);
+    }
+}
+
+/* =========================
+   MOBILE FIRST RESPONSIVE
+========================= */
+
+body{
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+    padding:20px;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.logo{
+    font-size:32px;
+    text-align:center;
+    width:100%;
+}
+
+.nav-links{
+    width:100%;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+.nav-links a{
+    font-size:15px;
+}
+
+/* HERO */
+
+.hero{
+    padding:60px 20px 30px;
+}
+
+.hero h1{
+    font-size:34px;
+    line-height:1.2;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+/* PRODUCTS */
+
+.products{
+    grid-template-columns:1fr;
+    padding:25px;
+    gap:35px;
+}
+
+/* CARDS */
+
+.card img{
+    height:320px;
+}
+
+.card-body h3{
+    font-size:22px;
+}
+
+.card-body p{
+    font-size:15px;
+}
+
+/* BUTTON */
+
+button{
+    padding:14px;
+    font-size:15px;
+}
+
+/* POPUP */
+
+.popup-card{
+    width:90%;
+    min-width:auto;
+    padding:25px;
+}
+
+.popup-card h2{
+    font-size:24px;
+}
+
+/* FOOTER */
+
+.footer{
+    padding:50px 25px;
+}
+
+.footer-grid{
+    grid-template-columns:1fr;
+    gap:40px;
+}
+
+.footer-logo{
+    font-size:32px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(min-width:768px){
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero h1{
+        font-size:44px;
+    }
+}
+
+/* =========================
+   DESKTOP
+========================= */
+
+@media(min-width:1100px){
+
+    .navbar{
+        padding:25px 60px;
+    }
+
+    .logo{
+        width:auto;
+        font-size:48px;
+    }
+
+    .nav-links{
+        width:auto;
+    }
+
+    .products{
+        grid-template-columns:repeat(4,1fr);
+        padding:60px;
+    }
+
+    .hero h1{
+        font-size:58px;
+    }
+}
